@@ -1,0 +1,26 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# PyCharm project settings
+.idea/
+*.iml
+
+# Local environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local project progress ledger
+PROJECT_STATUS.md
+
+# Local archive files
+*.zip

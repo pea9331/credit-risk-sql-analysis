@@ -1,0 +1,92 @@
+
+=== 1. 数据规模 ===
+记录数：30000
+字段数：25
+
+=== 2. 字段名称 ===
+ID
+LIMIT_BAL
+SEX
+EDUCATION
+MARRIAGE
+AGE
+PAY_0
+PAY_2
+PAY_3
+PAY_4
+PAY_5
+PAY_6
+BILL_AMT1
+BILL_AMT2
+BILL_AMT3
+BILL_AMT4
+BILL_AMT5
+BILL_AMT6
+PAY_AMT1
+PAY_AMT2
+PAY_AMT3
+PAY_AMT4
+PAY_AMT5
+PAY_AMT6
+default payment next month
+
+=== 3. 缺失值 ===
+ID                            0
+LIMIT_BAL                     0
+SEX                           0
+EDUCATION                     0
+MARRIAGE                      0
+AGE                           0
+PAY_0                         0
+PAY_2                         0
+PAY_3                         0
+PAY_4                         0
+PAY_5                         0
+PAY_6                         0
+BILL_AMT1                     0
+BILL_AMT2                     0
+BILL_AMT3                     0
+BILL_AMT4                     0
+BILL_AMT5                     0
+BILL_AMT6                     0
+PAY_AMT1                      0
+PAY_AMT2                      0
+PAY_AMT3                      0
+PAY_AMT4                      0
+PAY_AMT5                      0
+PAY_AMT6                      0
+default payment next month    0
+缺失值总数：0
+
+=== 4. 重复检查 ===
+完全重复记录数：0
+重复ID数：0
+
+=== 5. 分类与编码字段取值 ===
+SEX: [1, 2]
+EDUCATION: [0, 1, 2, 3, 4, 5, 6]
+MARRIAGE: [0, 1, 2, 3]
+PAY_0: [-2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+PAY_2: [-2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+PAY_3: [-2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+PAY_4: [-2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8]
+PAY_5: [-2, -1, 0, 2, 3, 4, 5, 6, 7, 8]
+PAY_6: [-2, -1, 0, 2, 3, 4, 5, 6, 7, 8]
+default payment next month: [0, 1]
+
+=== 6. 数值字段范围 ===
+              min      max
+LIMIT_BAL   10000  1000000
+AGE            21       79
+BILL_AMT1 -165580   964511
+BILL_AMT2  -69777   983931
+BILL_AMT3 -157264  1664089
+BILL_AMT4 -170000   891586
+BILL_AMT5  -81334   927171
+BILL_AMT6 -339603   961664
+PAY_AMT1        0   873552
+PAY_AMT2        0  1684259
+PAY_AMT3        0   896040
+PAY_AMT4        0   621000
+PAY_AMT5        0   426529
+PAY_AMT6        0   528666
